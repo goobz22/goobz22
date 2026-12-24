@@ -16,23 +16,6 @@ Beyond the public portfolio, the production systems I have designed and operated
 
 ---
 
-## AI usage, at scale
-
-I operate a fleet of maxed-out AI subscriptions rather than a metered API budget:
-
-| Subscription | Monthly cost |
-|---|---|
-| 4× Claude Max 20x | $800 |
-| 1× Claude Max 5x | $100 |
-| Cursor Pro+ and Cursor Pro | $80 |
-| **Total** | **~$1,000** |
-
-Every account runs at its daily, weekly, and total limits each cycle. A Max 20x account driven to its limits works out to **$2,000–3,000 per week** in metered-equivalent usage; four of them plus the Max 5x is **$8,500–12,750 per week — $40–50k per month on the conservative end, roughly one trillion tokens over the past six months** — for about $1,000 in subscriptions. The fleet was five Max 20x accounts until recently and scales to five to seven in September, which puts the metered-equivalent ceiling near $90k per month. This is not token maxxing; it is pushing AI to the edge of what is possible without seed funding.
-
-The output is measurable: **10,578 commits to ThothOS in 2026 alone** (15,868 total since 2023) — more code shipped this year than in all prior years combined — across roughly **1.8 million lines of maintained code**: ~1.5M TypeScript, ~215K C++/CUDA, ~36K Go.
-
----
-
 ## ThothOS — [thothos.net](https://thothos.net)
 
 **Business software that builds itself to fit you.** The published roadmap is three phases: build a complete business platform; teach it to build itself; launch it publicly. The first two phases are delivered and live; the public launch is in progress for 2026.
