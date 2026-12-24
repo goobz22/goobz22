@@ -87,14 +87,4 @@ I also learn by building: **Flake**, a social application for connecting groups 
 
 ---
 
-## On funding
-
-Mount Rushmore was designed to the waist — Borglum's final model included torsos, an inscription, and a Hall of Records. Because Congress funded it, Congress set the scope: in 1939 it directed that federal money be spent on the faces only, and in 1941 the funding ended and the monument was declared complete at $989,992.32. Seventeen miles away, Korczak Ziolkowski twice declined $10 million in federal funding for Crazy Horse; the project is slower, but no outside party can redefine its scope, and the full figure remains the plan.
-
-That is the reasoning behind self-funding ThothOS. Outside capital without contractual protection of scope means the funder ultimately decides what "finished" looks like. I will take investment when its terms guarantee the complete vision gets built; until then, roughly $1,000 per month in subscriptions buys full sovereignty over scope — with two advantages neither monument had: the cost of the work falls every quarter as inference prices drop, and completion is not open-ended, because launch is defined by a machine-computed RC go/no-go on a tagged release candidate — not a calendar streak of green nights.
-
-Verified, not asserted.
-
----
-
 **Matthew Goluba** · Technologies Unlimited · **mkgoluba@outlook.com**
