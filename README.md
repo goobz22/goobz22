@@ -83,8 +83,6 @@ The volume above is only sustainable because the agents run inside engineered co
 | [next-smart-hmr](https://github.com/Technologies-Unlimited/next-smart-hmr) | Route-aware HMR for Next.js ([npm](https://www.npmjs.com/package/next-smart-hmr)) — dependency-graph-driven so only affected tabs refresh; measured at ~25ms full graph build over 7,785 edges on a 2,301-file application. |
 | [HomeSchoolApp](https://github.com/Technologies-Unlimited/HomeSchoolApp) | Event-management platform for homeschool communities (Next.js 16, React 19, MongoDB). |
 
-I also learn by building: **Flake**, a social application for connecting groups around shared interests, was the vehicle for learning Expo and React Native.
-
 ---
 
 **Matthew Goluba** · Technologies Unlimited · **mkgoluba@outlook.com**
