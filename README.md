@@ -72,4 +72,4 @@ Spec-, test-, and bug-driven, enforced by tooling rather than convention:
 
 ---
 
-**Matthew Goluba** · Technologies Unlimited · **mkgoluba@outlook.com**
+**Matthew Goluba** · [ThothOS](https://thothos.net) · **mkgoluba@outlook.com**
