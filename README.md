@@ -57,19 +57,6 @@ Spec-, test-, and bug-driven, enforced by tooling rather than convention:
 - **Release readiness is a computed number, not a judgment.** The ThothOS readiness scoreboard declares **58 gates across a 524-dimension audit universe**; a declared but unmeasured gate is counted as unknown and blocks shipment, skipped tests never count as green, and launch is an RC go/no-go on a tagged release candidate (deterministic repeats, severity tiers, soak, drills) — not a calendar streak of green nights.
 - **The measuring instruments are audited with the same rigor as the product** — verified against planted defects, checked for unreachable verdicts and vacuous scans.
 
-The same methodology runs across unrelated stacks: a Next.js platform, browser extensions, a Go network monitor, and a C++/CUDA engine.
-
----
-
-## Agent infrastructure
-
-The volume above is only sustainable because the agents run inside engineered constraints:
-
-- **A hardened harness for Claude Code**: enforcement hooks that hard-block destructive git operations (verified by a 63-case bypass test suite), a three-tier memory architecture, and a shared-tree protocol allowing multiple agents to work one repository concurrently with automatic checkpointing.
-- **Autonomous programs** for long-running work: sweep-and-fix (root-cause every failure), product-truth evaluation (drive each user persona through the real product and grade delivered value, not test results), and security auditing (threat-model-driven tenant-isolation testing) — with durable, committed backlogs so findings survive context loss.
-- **openclaw**, an autonomous engineering orchestrator built on the Claude Agent SDK: ~102K lines, **583,026 orchestration events, 86,261 completed goals**, a reward-hacking monitor with 116 confirmed detections, and an independent verifier that overrode **56 of 111 agent-claimed successes**.
-- **[@goobz22/claude-runner](https://www.npmjs.com/package/@goobz22/claude-runner)** — unattended, resumable route-by-route browser testing.
-
 ---
 
 ## Open source
